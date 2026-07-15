@@ -6,4 +6,3 @@ langchain-chroma
 chromadb
 python-dotenv
 pypdf
-dotenv
