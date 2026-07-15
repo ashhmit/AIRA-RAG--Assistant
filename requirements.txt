@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-core
+langchain-mistralai
+langchain-chroma
+chromadb
+python-dotenv
+pypdf
+dotenv
