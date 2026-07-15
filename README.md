@@ -62,6 +62,11 @@ README.md
 - Hybrid search
 - Agentic AI integration
 
+
+#Live Demo
+
+https://aira-rag--assistant-akcicj5lczfvxeov8age2p.streamlit.app/
+
 ## Author
 
 Ashmit Sonkar
